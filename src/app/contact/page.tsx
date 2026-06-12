@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { publicContactEmail } from "@/lib/site";
 import { ContactForm } from "./ContactForm";
 import styles from "./page.module.css";
 
@@ -58,6 +59,12 @@ export default function ContactPage() {
             <h2 id="offices-heading" className={styles.sectionTitle}>
               Our Offices
             </h2>
+            <div className={styles.emailCard}>
+              <p className={styles.officeLabel}>Email</p>
+              <a href={`mailto:${publicContactEmail}`} className={styles.emailLink}>
+                {publicContactEmail}
+              </a>
+            </div>
             <ul className={styles.officeList}>
               {offices.map((office) => (
                 <li key={office.label} className={styles.officeCard}>

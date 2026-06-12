@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { publicContactEmail } from "@/lib/site";
 import styles from "./Footer.module.css";
 
 export function Footer() {
@@ -11,6 +12,9 @@ export function Footer() {
             <p className={styles.tagline}>
               Discipline · Reliability · Integrity
             </p>
+            <a href={`mailto:${publicContactEmail}`} className={styles.email}>
+              {publicContactEmail}
+            </a>
           </div>
           <div>
             <p className={styles.label}>Head Office</p>

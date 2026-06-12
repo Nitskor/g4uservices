@@ -60,6 +60,22 @@
   margin-bottom: 24px;
 }
 
+.emailCard {
+  padding: 24px;
+  margin-bottom: 20px;
+  background: var(--off-white);
+  border-radius: 8px;
+  border-left: 4px solid var(--red);
+}
+
+.emailLink {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .officeList {
   display: flex;
   flex-direction: column;

@@ -25,6 +25,18 @@
 .tagline {
   font-size: 14px;
   color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 12px;
+}
+
+.email {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.email:hover {
+  text-decoration: underline;
 }
 
 .label {
